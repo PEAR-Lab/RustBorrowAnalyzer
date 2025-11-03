@@ -1,6 +1,6 @@
 # Rust Borrowing Analyzer
 
-**Disclaimer: (vibe) coded in a day for fun. Use at your unrisk.**
+**Disclaimer: (vibe) coded in a day for fun. Use at your own risk.**
 
 A command-line tool for analyzing Rust variable lifetimes, borrows, and moves. It uses `rustc`'s NLL (Non-Lexical Lifetimes) facts and MIR (Mid-level Intermediate Representation) dumps to generate a detailed history of each variable.
 
